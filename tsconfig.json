@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "lib": ["ES2022"],
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "sourceMap": true,
+    "declaration": true,
+    "noImplicitReturns": true,
+    "paths": {
+      "@shared/*":        ["./src/shared/*"],
+      "@domain/*":        ["./src/domain/*"],
+      "@application/*":   ["./src/application/*"],
+      "@infrastructure/*":["./src/infrastructure/*"],
+      "@presentation/*":  ["./src/presentation/*"],
+      "@container/*":     ["./src/container/*"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
